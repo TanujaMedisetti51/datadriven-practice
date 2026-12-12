@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cedar_lake_5917), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Pairwise Latency Maximum](./practice/sql/pairwise-latency-maximum) | SQL | Medium | 2026-12-12 |
 | [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Easy | 2026-12-12 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-12-12 |
 
