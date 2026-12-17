@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cedar_lake_5917), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Active Campaigns](./practice/sql/active-campaigns) | SQL | Hard | 2026-12-17 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-12-13 |
 | [Above Average Product Prices](./practice/sql/above-average-product-prices) | SQL | Hard | 2026-12-13 |
 | [Above Average Interactions](./practice/sql/above-average-interactions) | SQL | Medium | 2026-12-13 |
