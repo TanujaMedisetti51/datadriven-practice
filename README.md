@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cedar_lake_5917), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Three Clouds](./practice/sql/three-clouds) | SQL | Medium | 2026-12-19 |
 | [Balance of Arms](./practice/sql/balance-of-arms) | SQL | Hard | 2026-12-19 |
 | [Annual Cloud Spend Summary](./practice/sql/annual-cloud-spend-summary) | SQL | Easy | 2026-12-18 |
 | [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-12-18 |
