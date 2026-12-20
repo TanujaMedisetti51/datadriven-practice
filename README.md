@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cedar_lake_5917), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Between Worlds](./practice/sql/between-worlds) | SQL | Hard | 2026-12-20 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-12-20 |
 | [Buyers Who Never Browsed](./practice/sql/buyers-who-never-browsed) | SQL | Medium | 2026-12-19 |
 | [Three Clouds](./practice/sql/three-clouds) | SQL | Medium | 2026-12-19 |
