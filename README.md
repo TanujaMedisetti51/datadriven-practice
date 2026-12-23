@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cedar_lake_5917), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Unclaimed](./practice/sql/the-unclaimed) | SQL | Hard | 2026-12-23 |
 | [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-12-23 |
 | [The Shop Window](./practice/sql/the-shop-window) | SQL | Medium | 2026-12-23 |
 | [The Blast Radius](./practice/sql/the-blast-radius) | SQL | Hard | 2026-12-22 |
