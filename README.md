@@ -24,7 +24,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cedar_lake_5917), committe
 | [Above Average Product Prices](./practice/sql/above-average-product-prices) | SQL | Hard | 2026-12-13 |
 | [Above Average Interactions](./practice/sql/above-average-interactions) | SQL | Medium | 2026-12-13 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-12-12 |
-| [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Medium | 2026-12-12 |
+| [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-12-12 |
 | [Pairwise Latency Maximum](./practice/sql/pairwise-latency-maximum) | SQL | Medium | 2026-12-12 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-12-12 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-12-12 |
