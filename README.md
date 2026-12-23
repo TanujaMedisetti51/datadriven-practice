@@ -17,7 +17,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cedar_lake_5917), committe
 | [Annual Cloud Spend Summary](./practice/sql/annual-cloud-spend-summary) | SQL | Easy | 2026-12-18 |
 | [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-12-18 |
 | [Alert Response Breakdown](./practice/sql/alert-response-breakdown) | SQL | Medium | 2026-12-18 |
-| [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Medium | 2026-12-17 |
+| [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-12-17 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-12-17 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-12-17 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-12-13 |
