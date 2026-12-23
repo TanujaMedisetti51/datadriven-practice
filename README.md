@@ -11,7 +11,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cedar_lake_5917), committe
 | [The Blast Radius](./practice/sql/the-blast-radius) | SQL | Hard | 2026-12-22 |
 | [Between Worlds](./practice/sql/between-worlds) | SQL | Hard | 2026-12-20 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-12-20 |
-| [Buyers Who Never Browsed](./practice/sql/buyers-who-never-browsed) | SQL | Medium | 2026-12-19 |
+| [Sight Unseen](./practice/sql/sight-unseen) | SQL | Medium | 2026-12-19 |
 | [Three Clouds](./practice/sql/three-clouds) | SQL | Medium | 2026-12-19 |
 | [Balance of Arms](./practice/sql/balance-of-arms) | SQL | Hard | 2026-12-19 |
 | [Annual Cloud Spend Summary](./practice/sql/annual-cloud-spend-summary) | SQL | Easy | 2026-12-18 |
