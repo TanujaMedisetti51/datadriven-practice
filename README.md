@@ -22,7 +22,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cedar_lake_5917), committe
 | [Active Campaigns](./practice/sql/active-campaigns) | SQL | Hard | 2026-12-17 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-12-13 |
 | [Above Average Product Prices](./practice/sql/above-average-product-prices) | SQL | Hard | 2026-12-13 |
-| [Above Average Interactions](./practice/sql/above-average-interactions) | SQL | Medium | 2026-12-13 |
+| [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-12-13 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-12-12 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-12-12 |
 | [Pairwise Latency Maximum](./practice/sql/pairwise-latency-maximum) | SQL | Medium | 2026-12-12 |
