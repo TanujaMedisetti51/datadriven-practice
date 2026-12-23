@@ -28,7 +28,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cedar_lake_5917), committe
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-12-13 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-12-12 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-12-12 |
-| [Pairwise Latency Maximum](./practice/sql/pairwise-latency-maximum) | SQL | Medium | 2026-12-12 |
+| [Same Call Twice](./practice/sql/same-call-twice) | SQL | Medium | 2026-12-12 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-12-12 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-12-12 |
 
