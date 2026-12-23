@@ -14,7 +14,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cedar_lake_5917), committe
 | [Sight Unseen](./practice/sql/sight-unseen) | SQL | Medium | 2026-12-19 |
 | [Three Clouds](./practice/sql/three-clouds) | SQL | Medium | 2026-12-19 |
 | [Balance of Arms](./practice/sql/balance-of-arms) | SQL | Hard | 2026-12-19 |
-| [Annual Cloud Spend Summary](./practice/sql/annual-cloud-spend-summary) | SQL | Easy | 2026-12-18 |
+| [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-12-18 |
 | [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-12-18 |
 | [Sleepless on Call](./practice/sql/sleepless-on-call) | SQL | Medium | 2026-12-18 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-12-17 |
