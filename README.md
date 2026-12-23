@@ -21,7 +21,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cedar_lake_5917), committe
 | [Active Token Owners in 2026](./practice/sql/active-token-owners-in-year) | SQL | Easy | 2026-12-17 |
 | [Active Campaigns](./practice/sql/active-campaigns) | SQL | Hard | 2026-12-17 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-12-13 |
-| [Above Average Product Prices](./practice/sql/above-average-product-prices) | SQL | Hard | 2026-12-13 |
+| [Never Came Cheap](./practice/sql/never-came-cheap) | SQL | Hard | 2026-12-13 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-12-13 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-12-12 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-12-12 |
