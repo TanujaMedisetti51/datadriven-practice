@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cedar_lake_5917), committe
 | [Alert Response Breakdown](./practice/sql/alert-response-breakdown) | SQL | Medium | 2026-12-18 |
 | [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Medium | 2026-12-17 |
 | [Active Token Owners in 2026](./practice/sql/active-token-owners-in-year) | SQL | Easy | 2026-12-17 |
-| [Active Campaigns](./practice/sql/active-campaigns) | SQL | Hard | 2026-12-17 |
+| [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-12-17 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-12-13 |
 | [Never Came Cheap](./practice/sql/never-came-cheap) | SQL | Hard | 2026-12-13 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-12-13 |
