@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cedar_lake_5917), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Feast or Famine](./practice/sql/feast-or-famine) | SQL | Hard | 2026-12-24 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-12-24 |
 | [The Unclaimed](./practice/sql/the-unclaimed) | SQL | Hard | 2026-12-23 |
 | [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-12-23 |
