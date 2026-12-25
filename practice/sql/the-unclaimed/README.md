@@ -1,6 +1,6 @@
 # The Unclaimed
 
-*Every account was issued to someone. A few answer to no one.*
+*Not every number got the job*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_unclaimed)
 
