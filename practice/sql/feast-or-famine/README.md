@@ -1,6 +1,6 @@
 # Feast or Famine
 
-*No tokens expired so security got nervous*
+*Nothing expires until everything does*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/feast_or_famine)
 
