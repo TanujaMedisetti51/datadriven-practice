@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cedar_lake_5917), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Back So Soon](./practice/sql/back-so-soon) | SQL | Hard | 2026-12-25 |
 | [Pods in Distress](./practice/sql/pods-in-distress) | SQL | Easy | 2026-12-25 |
 | [Feast or Famine](./practice/sql/feast-or-famine) | SQL | Hard | 2026-12-24 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-12-24 |
