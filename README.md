@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cedar_lake_5917), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [A Cut Above](./practice/sql/a-cut-above) | SQL | Easy | 2026-12-26 |
 | [Splitting the Load](./practice/sql/splitting-the-load) | SQL | Hard | 2026-12-25 |
 | [Back So Soon](./practice/sql/back-so-soon) | SQL | Hard | 2026-12-25 |
 | [Pods in Distress](./practice/sql/pods-in-distress) | SQL | Easy | 2026-12-25 |
