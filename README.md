@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cedar_lake_5917), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Until Relieved](./practice/sql/until-relieved) | SQL | Hard | 2026-12-26 |
 | [Familiar Strangers](./practice/sql/familiar-strangers) | SQL | Hard | 2026-12-26 |
 | [A Cut Above](./practice/sql/a-cut-above) | SQL | Easy | 2026-12-26 |
 | [Splitting the Load](./practice/sql/splitting-the-load) | SQL | Hard | 2026-12-25 |
