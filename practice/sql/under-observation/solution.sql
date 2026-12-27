@@ -15,7 +15,7 @@
 -- select svc_name, max(deploy_growth) as deploy_growth
 -- from cte3
 
--- effcinet one
+-- another method
 WITH cte1 AS (
     SELECT LOWER(d.svc_name) AS svc_name, d.deploy_at
     FROM deploy_logs d
@@ -34,5 +34,5 @@ cte2 AS (
     FROM cte1
     GROUP BY svc_name
 )
-SELECT svc_name,MAX(deploy_growth) AS deploy_growth
+SELECT svc_name, MAX(deploy_growth) AS deploy_growth
 FROM cte2;
