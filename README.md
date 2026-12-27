@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cedar_lake_5917), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [In the Longest Shadow](./practice/sql/in-the-longest-shadow) | SQL | Hard | 2026-12-27 |
 | [Under Observation](./practice/sql/under-observation) | SQL | Medium | 2026-12-27 |
 | [Until Relieved](./practice/sql/until-relieved) | SQL | Hard | 2026-12-26 |
 | [Familiar Strangers](./practice/sql/familiar-strangers) | SQL | Hard | 2026-12-26 |
