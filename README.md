@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cedar_lake_5917), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-12-28 |
 | [The Same Aisle](./practice/sql/the-same-aisle) | SQL | Easy | 2026-12-28 |
 | [Hours of Excess](./practice/python/hours-of-excess) | Python | Easy | 2026-12-27 |
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-12-27 |
