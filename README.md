@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cedar_lake_5917), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Close Enough](./practice/python/close-enough) | Python | Medium | 2026-12-31 |
 | [Proof of Life](./practice/sql/proof-of-life) | SQL | Easy | 2026-12-31 |
 | [The Ones That Count](./practice/python/the-ones-that-count) | Python | Easy | 2026-12-30 |
 | [The Premium Shelf](./practice/sql/the-premium-shelf) | SQL | Hard | 2026-12-30 |
