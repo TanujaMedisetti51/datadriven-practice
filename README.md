@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cedar_lake_5917), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Whole Tab](./practice/sql/the-whole-tab) | SQL | Easy | 2027-01-01 |
 | [The View From Today](./practice/python/the-view-from-today) | Python | Hard | 2027-01-01 |
 | [The Last Word](./practice/python/the-last-word) | Python | Easy | 2027-01-01 |
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2027-01-01 |
