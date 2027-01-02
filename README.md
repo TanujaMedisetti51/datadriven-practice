@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cedar_lake_5917), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Mirror Words](./practice/python/the-mirror-words) | Python | Medium | 2027-01-02 |
 | [Three Peaks](./practice/sql/three-peaks) | SQL | Hard | 2027-01-02 |
 | [The Whole Tab](./practice/sql/the-whole-tab) | SQL | Easy | 2027-01-01 |
 | [The View From Today](./practice/python/the-view-from-today) | Python | Hard | 2027-01-01 |
